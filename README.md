@@ -8,7 +8,7 @@
 
 A sleek Android Clock, Weather, Timer, and Stopwatch app with a hidden, end-to-end encrypted **1-on-1 private chat & live voice chat** built strictly for two people.
 
-[![Version](https://img.shields.io/badge/Version-1.0.5-8B5CF6?style=for-the-badge)](./releases/Clockit.apk?raw=true)
+[![Version](https://img.shields.io/badge/Version-1.1.0-8B5CF6?style=for-the-badge)](./releases/Clockit.apk?raw=true)
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](./releases/Clockit.apk?raw=true)
 [![Security](https://img.shields.io/badge/Encryption-AES--256-10B981?style=for-the-badge)](#privacy--security)
 [![Size](https://img.shields.io/badge/APK%20Size-17%20MB-06B6D4?style=for-the-badge)](./releases/Clockit.apk?raw=true)
@@ -17,7 +17,7 @@ A sleek Android Clock, Weather, Timer, and Stopwatch app with a hidden, end-to-e
 
 ### 👇 Download for Android
 
-[![Download Clockit APK](https://img.shields.io/badge/⬇%20DOWNLOAD%20CLOCKIT%20APK%20(v1.0.5)-7C3AED?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sushantpr07/Clockit/raw/main/releases/Clockit.apk)
+[![Download Clockit APK](https://img.shields.io/badge/⬇%20DOWNLOAD%20CLOCKIT%20APK%20(v1.1.0)-7C3AED?style=for-the-badge&logo=android&logoColor=white)](https://github.com/sushantpr07/Clockit/raw/main/releases/Clockit.apk)
 
 *No sign-up · No phone number · No email · Free direct install*
 
@@ -32,7 +32,7 @@ A sleek Android Clock, Weather, Timer, and Stopwatch app with a hidden, end-to-e
 3. If Android asks for permission, enable **"Allow from this source"** and tap **Install**.
 4. Open **Clockit** from your home screen — it looks and works like a normal **Clock, Weather, Timer & Stopwatch** app.
 
-> **Updating from an older version?** Simply download and install the latest APK directly — it updates smoothly without uninstalling.
+> **Automatic In-App Updates:** Starting from **v1.1.0**, whenever a new update is released, Clockit notifies you right inside the app with an optional **Update Now / Later** prompt — no need to visit the website again!
 
 ---
 
